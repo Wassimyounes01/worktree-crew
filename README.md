@@ -20,6 +20,18 @@ Two designers want to try different checkout layouts. Give each a separate folde
 
 The folders share Git history. Save the work you want to keep and decide what to merge yourself.
 
+## Compare two navigation designs from the same starting point
+
+Switching branches in one folder can mix preview files from two designs. A leftover screenshot may show yesterday’s menu even though the source code has changed.
+
+**Worked example** — Create two working folders from the same clean commit. Try a sidebar in one and a top menu in the other. Save each preview locally. Inspect both folders before cleanup. Even an ignored screenshot in one folder should block automatic cleanup for the run. Preserve the preferred changes and review both folders by hand.
+
+**What you gain** — Compare the recorded starting commit and both previews. You can tell which files belong to each design and keep unfinished work available.
+
+**When to keep it simple** — For a single edit, stay in your usual checkout. The folders share Git history and configuration.
+
+[Compare related tools](../../../genesis-suite/blob/codex/initial-release/TOOLS.md) · [Test against your current workflow](../../../genesis-suite/blob/codex/initial-release/WORKFLOWS.md)
+
 ## Try a two-worker run
 
 Use Python 3.10 or newer and a recent Git release. Save `workspaces.py` outside the project. From the folder containing the script, replace `./project` with the path to a trusted, clean Git repository.
