@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="368" viewBox="0 0 1440 368" role="img" aria-labelledby="title desc">
+<title id="title">Worktree Crew</title>
+<desc id="desc">Give each worker its own checkout.</desc>
+<defs>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#F5D76C" opacity=".26"/></pattern>
+<linearGradient id="bg" x2="1" y2=".7"><stop stop-color="#302618"/><stop offset="1" stop-color="#121720"/></linearGradient>
+</defs>
+<rect width="1440" height="368" rx="26" fill="url(#bg)"/>
+<rect x="964" y="0" width="476" height="368" fill="url(#grid)"/>
+<g fill="#F5D76C" font-family="Arial,Helvetica,sans-serif">
+<path d="M73 62h11v24H73zm19-12h11v36H92zm19 5h11v31h-11z"/>
+<text x="140" y="81" font-size="24" letter-spacing="4" font-weight="700">DEVELOPER TOOLS</text>
+<text x="68" y="208" font-size="91" fill="#fffbee" letter-spacing="-3" font-weight="700">Worktree Crew</text>
+<text x="74" y="289" font-size="42" letter-spacing="-.6">Give each worker its own checkout.</text>
+</g>
+<g transform="translate(1207 184) rotate(-9)">
+<rect x="-126" y="-109" width="260" height="252" rx="50" fill="#11151f" stroke="#F5D76C" stroke-width="4"/>
+<rect x="-118" y="-135" width="260" height="252" rx="50" fill="#F5D76C"/>
+<g transform="translate(-68 -90)" fill="none" stroke="#302618" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M38 134V26 M38 102Q120 102 120 56V26"/><circle cx="38" cy="120" r="15" fill="#F5D76C"/><circle cx="38" cy="27" r="15" fill="#F5D76C"/><circle cx="120" cy="27" r="15" fill="#F5D76C"/></g>
+</g></svg>
