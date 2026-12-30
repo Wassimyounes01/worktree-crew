@@ -8,6 +8,18 @@
 
 **One Python file** · **No third-party packages** · **No automatic merges**
 
+## How can two people edit the same file independently?
+
+Two designers want to try different checkout layouts. Give each a separate folder. They can both edit the same template and compare screenshots against a shared starting point. If either folder still contains edits, the cleanup check stops.
+
+- **Parallel debugging** — Let one person reproduce a bug while another tries a fix. Keep the original failing version available for comparison.
+- **Independent review** — Give a reviewer a clean checkout for baseline tests while a developer experiments in another folder.
+
+> [!TIP]
+> Use a clean disposable Git project for [the two-worker walkthrough](#try-a-two-worker-run). Add a text file to one folder and run `inspect` to see it flagged.
+
+The folders share Git history. Save the work you want to keep and decide what to merge yourself.
+
 ## Try a two-worker run
 
 Use Python 3.10 or newer and a recent Git release. Save `workspaces.py` outside the project. From the folder containing the script, replace `./project` with the path to a trusted, clean Git repository.
